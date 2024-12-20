@@ -1,4 +1,3 @@
-<h1>How to save DVR files to the SD card slot (for emmc only)</h1>
 
 If your Radxa OpenIPC image is running from onboard emmc, the sd card slot is free for us to insert an sd card and save dvr files.
 
