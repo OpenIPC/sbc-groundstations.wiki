@@ -2,7 +2,7 @@
 
 We're going to rely on NetworkManager.<br>
 
-* via nmtui <br>
+* via nmtui (recommended) <br>
     enter `nmtui` into the command line and use the on-screen menu to establish a connection to your home wi-fi network. (ideally 2.4ghz as to not interfere with your video on 5.8ghz)
 
 * via nmcli <br>
