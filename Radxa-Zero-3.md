@@ -1,1 +1,0 @@
-Guides to the Radxa Zero 3
